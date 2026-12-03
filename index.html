@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ellen Yeats, Ph.D.</title>
+  <meta name="description" content="Ellen Yeats, Ph.D. — biomedical engineer working on histotripsy and image-guided therapeutic ultrasound. Research and teaching.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="name" href="index.html">Ellen Yeats</a>
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="simulator.html">Ultrasound Lab</a></li>
+      <!-- <li><a href="#outreach">Outreach</a></li> -->
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- ======================= INTRO ======================= -->
+  <div class="hero">
+    <img class="photo" src="img/photo.jpg" alt="Ellen Yeats" width="180" height="180">
+    <div>
+      <h1>Ellen Yeats, Ph.D.</h1>
+      <div class="title">Postdoctoral Fellow, Biomedical Engineering · University of Michigan<br>
+        NIH T32 Fellow in Translational Imaging, Department of Radiology</div>
+      <p>I am a biomedical engineer who develops <strong>histotripsy</strong>, a non-invasive way to destroy
+        tissue with focused ultrasound, and the imaging needed to guide it. My work combines acoustic physics,
+        ultrasound and MRI, and translational studies to make histotripsy precise and reliable enough for the clinic.</p>
+      <p>I also enjoy teaching. In Fall 2026 I designed and taught the ultrasound imaging unit of BME/ECE 516, a graduate imaging course, including
+        a <a href="simulator.html">browser-based ultrasound lab</a> that students use to run their own imaging experiments.</p>
+      <div class="links">
+        <a class="btn primary" href="https://scholar.google.com/citations?user=yEJJmQIAAAAJ&amp;hl=en">Google Scholar</a>
+        <!-- TODO: add your CV as cv.pdf in this folder -->
+        <!-- <a class="btn" href="cv.pdf">CV (PDF)</a>  restore when cv.pdf is added -->
+        <a class="btn" href="simulator.html">Teaching: Ultrasound Lab</a>
+        <a class="btn" href="mailto:yeatsem@umich.edu">Email</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================= RESEARCH ======================= -->
+  <section id="research">
+    <h2>Research</h2>
+    <p>Histotripsy uses short, high-pressure pulses of focused ultrasound to form bubble clouds that break tissue
+      down mechanically, without incisions, heat or ionizing radiation. My research addresses two questions
+      that limit its clinical use: <em>can we deliver the focus where we intend, through tissue that distorts
+      the sound?</em> and <em>can we see, during the procedure, what we are treating?</em></p>
+
+    <div class="grid2">
+      <div class="card">
+        <span class="tag">Current · Postdoc</span>
+        <h3>MRI + ultrasound guidance for prostate histotripsy</h3>
+        <p>I develop imaging guidance that combines MRI and ultrasound for histotripsy treatment of enlarged prostate (benign prostatic
+          hyperplasia) and prostate cancer: targeting, real-time monitoring and confirmation of the treated volume.</p>
+        <!-- TODO: one sentence on key results / methods (phantoms, elastography, in vivo studies) and a figure -->
+      </div>
+      <div class="card">
+        <span class="tag">Ph.D. · 2018–2023</span>
+        <h3>Automatic phase correction for histotripsy</h3>
+        <p>Tissue between the transducer and the target distorts the ultrasound wave (phase aberration), which blurs the focus and limits
+          what histotripsy can reach in the abdomen. For my dissertation I developed methods that correct this automatically, using the acoustic
+          emissions from the histotripsy bubble cloud itself. I validated them in tissue and in vivo in porcine liver, and showed that correction
+          expands the region that can be treated.
+          Advisors: Tim Hall, Ph.D., and Zhen Xu, Ph.D.</p>
+        <!-- TODO: link to thesis on Deep Blue and 1–2 key papers -->
+      </div>
+    </div>
+
+    <figure class="figure" style="margin:26px 0 8px">
+      <img class="diagram" src="img/research-1.jpg" alt="3-D renderings of a patient's abdomen and liver: without aberration correction 57% of the liver volume is within the treatment envelope (green); with aberration correction 83%">
+      <figcaption><strong>Aberration correction expands where histotripsy can treat.</strong> The
+        part of the liver that histotripsy can reach (green) grows from 57% to 83% of the liver volume with aberration correction.
+        From Yeats <i>et al.</i>, <a href="https://doi.org/10.1088/1361-6560/ae222c"><i>Physics in Medicine &amp; Biology</i> 70:235038 (2025)</a>.</figcaption>
+    </figure>
+
+    <h3>Selected publications</h3>
+    <ol class="pubs" reversed>
+      <li><a class="ptitle" href="https://doi.org/10.1088/1361-6560/ae222c">Aberration correction expands the treatment envelope for histotripsy in the liver.</a>
+        <span class="authors"><b>E. Yeats</b>, N. Lu, J. Sukovich, Z. Xu, T. L. Hall.</span>
+        <span class="venue"><i>Physics in Medicine &amp; Biology</i> 70(23):235038, 2025.</span></li>
+      <li><a class="ptitle" href="https://doi.org/10.1109/TUFFC.2024.3409638">In vivo cavitation-based aberration correction of histotripsy in porcine liver.</a>
+        <span class="authors"><b>E. Yeats</b>, N. Lu, G. Stocker, M. Komaiha, J. R. Sukovich, Z. Xu, T. L. Hall.</span>
+        <span class="venue"><i>IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control</i> 71(8):1019–1029, 2024.</span></li>
+      <li><a class="ptitle" href="https://doi.org/10.1080/02656736.2023.2266594">Aberration correction in abdominal histotripsy.</a>
+        <span class="authors"><b>E. Yeats</b>, T. L. Hall.</span>
+        <span class="venue"><i>International Journal of Hyperthermia</i> 40(1):2266594, 2023.</span></li>
+      <li><a class="ptitle" href="https://doi.org/10.1016/j.ultrasmedbio.2023.01.004">Soft tissue aberration correction for histotripsy using acoustic emissions from cavitation cloud nucleation and collapse.</a>
+        <span class="authors"><b>E. Yeats</b>, N. Lu, J. R. Sukovich, Z. Xu, T. L. Hall.</span>
+        <span class="venue"><i>Ultrasound in Medicine &amp; Biology</i> 49(5):1182–1193, 2023.</span></li>
+      <li><a class="ptitle" href="https://doi.org/10.1088/1361-6560/ac7d90">Effects of phase aberration on transabdominal focusing for a large aperture, low f-number histotripsy transducer.</a>
+        <span class="authors"><b>E. Yeats</b>, D. Gupta, Z. Xu, T. L. Hall.</span>
+        <span class="venue"><i>Physics in Medicine &amp; Biology</i> 67(15):155004, 2022.</span></li>
+    </ol>
+    <p class="small muted">Full list on <a href="https://scholar.google.com/citations?user=yEJJmQIAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+
+    <h3>Training</h3>
+    <ul class="timeline">
+      <li><span class="when">2025–present</span><span>NIH T32 Training Fellow in Translational Imaging, Department of Radiology, University of Michigan</span></li>
+      <li><span class="when">2024–present</span><span>Postdoctoral Fellow, Department of Biomedical Engineering, University of Michigan</span></li>
+      <li><span class="when">2018–2023</span><span>Ph.D., Biomedical Engineering, University of Michigan (defended 2023; degree conferred May 2024)</span></li>
+      <!-- TODO: add B.S. / earlier degrees -->
+    </ul>
+  </section>
+
+  <!-- ======================= TEACHING ======================= -->
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <p><strong>BME/ECE 516 (graduate biomedical imaging), University of Michigan, Fall 2026.</strong>
+      I designed and taught the course's ultrasound unit (lectures, homework with answer keys, and a final project), built for students
+      who know signals and Fourier analysis well but have no background in ultrasound.</p>
+    <!-- TODO: confirm the official course title and add enrolment / evaluation numbers if you want to cite them -->
+
+    <div class="feature">
+      <a href="simulator.html"><img src="img/sim/stage2.jpg" alt="The BME 516 Ultrasound Lab: a phased-array sector image of a point reflector with grating-lobe copies"></a>
+      <div>
+        <span class="tag">Course project</span>
+        <h3 style="margin-top:0">BME 516 Ultrasound Lab</h3>
+        <p>A web-based ultrasound simulator I built as the unit's final project. In seven stages, students
+          work out hidden probe and tissue parameters from their own experiments, predict results before they measure,
+          and design imaging systems against requirements that conflict with each other.</p>
+        <a class="btn primary" href="simulator.html">See the lab →</a>
+      </div>
+    </div>
+
+    <h3>Lectures</h3>
+    <p class="muted small">Each lecture starts from first principles and is supported by figures, animations and k-Wave simulations I made for the course.</p>
+    <ol class="lectures">
+      <li><strong>Introduction to ultrasound imaging</strong><span>Sound waves, pulse-echo, A-mode and B-mode images, and what makes ultrasound unique among imaging modalities</span></li>
+      <li><strong>Wave propagation and transmit signals</strong><span>The wave equation, attenuation and dispersion, bandpass pulses, the analytic signal and the envelope</span></li>
+      <li><strong>Image formation and resolution</strong><span>The pulse-echo model, beam patterns, time-gain compensation, and the image as reflectivity convolved with the PSF</span></li>
+      <li><strong>Speckle and diffraction</strong><span>Rayleigh statistics and speckle SNR, depth and lateral resolution, and the Huygens–Fresnel principle</span></li>
+      <li><strong>Fresnel and Fraunhofer approximations</strong><span>Near and far field, beam steering with phase, and the beam pattern as the Fourier transform of the aperture</span></li>
+      <li><strong>Focusing and apodization</strong><span>Focal spot width λz/D, depth of field, mechanical and electronic focusing</span></li>
+      <li><strong>Pulsed beams and arrays</strong><span>Diffraction as propagation delays, short-pulse edge waves (the off-axis “X”), transmit and receive beamforming</span></li>
+      <li><strong>Array systems and Doppler</strong><span>Grating lobes as spatial aliasing, angular sampling, frame rate, dynamic receive focusing, pulsed Doppler</span></li>
+    </ol>
+    <!-- TODO: if you want to share a sample lecture, export it to PDF, put it in /teaching and link it here -->
+
+    <h3>Lecture figures</h3>
+    <p class="muted small">A selection of figures and animations I made for these lectures.</p>
+    <div class="gallery">
+      <figure class="figure wide">
+        <img class="diagram" src="img/teaching/grating-lobes.png" alt="Element positions as a comb and its Fourier transform; beam patterns for d = λ/2 and d = 1.25λ showing grating lobes in the visible region" loading="lazy">
+        <figcaption><strong>Grating lobes as spatial aliasing.</strong> An array samples its aperture with a comb of elements; the comb's
+          Fourier transform puts copies of the main lobe every 1/d, and they become grating lobes once they enter the visible region |sin θ| ≤ 1.</figcaption>
+      </figure>
+      <figure class="figure">
+        <video src="media/dynamic-receive-focusing.mp4" controls muted loop playsinline preload="metadata"></video>
+        <figcaption><strong>Dynamic receive focusing.</strong> Animation of transmit, returning echoes and delay-and-sum beamforming.</figcaption>
+      </figure>
+      <figure class="figure">
+        <img class="diagram" src="img/teaching/pulsed-doppler.png" alt="Pulsed Doppler: echoes from successive pulses sampled at the range gate form a slow sinusoid" loading="lazy">
+        <figcaption><strong>Pulsed Doppler.</strong> Sampling the echo at the range gate once per pulse traces out a slow sinusoid at the Doppler frequency.</figcaption>
+      </figure>
+      <figure class="figure wide">
+        <img class="diagram" src="img/teaching/off-axis-x.png" alt="Received signal across the focal plane showing the X pattern of edge waves for a short pulse" loading="lazy">
+        <figcaption><strong>Why short pulses change the beam pattern.</strong> Off axis, the pulses from the near and far aperture edges stop overlapping and form an X of weak edge waves.</figcaption>
+      </figure>
+      <figure class="figure wide">
+        <img class="diagram" src="img/teaching/fresnel-parabola.png" alt="Fresnel wavelets as shifted parabolas and their Fraunhofer limit as tilted planes" loading="lazy">
+        <figcaption><strong>From Fresnel to Fraunhofer.</strong> Each wavelet is the same parabola slid sideways; in the far field, all that is left is a tilt, which is why the far-field pattern is a Fourier transform.</figcaption>
+      </figure>
+    </div>
+
+    <h3>Assignments I designed</h3>
+    <ul>
+      <li><strong>“The Invisible Fat Layer”</strong>: a homework and lecture segment on reflection from thin layers, axial resolution, the analytic signal, attenuation and TGC.</li>
+      <li><strong>“The Unlabeled Probe”</strong> (Homework 5): apodization, Fresnel and Fraunhofer zones of a Gaussian aperture, speckle statistics and lesion detectability.</li>
+      <li><strong>The BME 516 Ultrasound Lab</strong> (final project): <a href="simulator.html">described here</a>.</li>
+    </ul>
+
+    <div class="todo">TODO (optional): add other teaching experience — guest lectures, TA roles, mentoring of undergraduate and graduate students — and a one-paragraph teaching philosophy or a link to your teaching statement.</div>
+  </section>
+
+  <!-- ======================= OUTREACH ======================= -->
+  <section id="outreach" hidden>
+    <h2>Outreach &amp; Mentoring</h2>
+    <div class="todo">TODO: describe your educational outreach (K-12 programs, public talks, demos, mentoring, DEI work).
+      One short paragraph per activity with dates, audience and your role works well. Delete this section if you'd rather leave it out.</div>
+  </section>
+
+  <!-- ======================= CONTACT ======================= -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Department of Biomedical Engineering, University of Michigan, Ann Arbor, MI<br>
+      <a href="mailto:yeatsem@umich.edu">yeatsem@umich.edu</a> ·
+      <a href="https://scholar.google.com/citations?user=yEJJmQIAAAAJ&amp;hl=en">Google Scholar</a>
+      <!-- TODO: add ORCID / LinkedIn if you'd like -->
+    </p>
+  </section>
+</main>
+
+<footer><div class="inner"><span>© 2026 Ellen Yeats</span><span>Last updated December 2026</span></div></footer>
+</body>
+</html>

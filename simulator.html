@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BME 516 Ultrasound Lab · Ellen Yeats</title>
+  <meta name="description" content="A browser-based ultrasound imaging lab designed by Ellen Yeats as the final project of the ultrasound unit of BME/ECE 516 at the University of Michigan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="name" href="index.html">Ellen Yeats</a>
+    <ul>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#teaching">Teaching</a></li>
+      <li><a href="simulator.html" aria-current="page">Ultrasound Lab</a></li>
+      <!-- <li><a href="index.html#outreach">Outreach</a></li> -->
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <span class="tag">Teaching · BME/ECE 516 · Fall 2026</span>
+    <h1>BME 516 Ultrasound Lab</h1>
+    <p class="title muted" style="font-size:18px">A browser-based ultrasound imaging lab: the final project of the ultrasound unit I designed and taught.</p>
+
+    <figure class="figure" style="margin:22px 0 10px">
+      <img src="img/sim/stage4.jpg" alt="Stage 4 of the lab: a phased-array sector image where students design frequency, pitch, line count and focal zones to meet competing specifications">
+      <figcaption>Stage 4, “Design under competing specifications”: students choose frequency, element pitch, number of lines and transmit focal zones,
+        and the image is built only from the lines they fire.</figcaption>
+    </figure>
+
+    <p>Students work in a simulated 2-D water tank and tissue phantom with the instruments a real lab would have:
+      single-element and array transducers, A-mode, B-mode and sector images, a hydrophone, and pulsed Doppler.
+      Each student gets a personal access key and their own randomized scenes, and progresses through seven stages that
+      follow the lectures, from basic pulse-echo ranging to array design, compounding, Doppler and imaging artifacts.</p>
+    <!-- TODO: add a live link when one is available off campus, e.g.
+         <a class="btn primary" href="https://...">Try it as a guest</a> -->
+    <p class="muted small">The lab runs on a University of Michigan server for enrolled students. A guest demo is available on request.</p>
+  </section>
+
+  <section>
+    <h2>Design principles</h2>
+    <p>I designed the lab to test whether students understand the physics, not whether they can take caliper measurements.</p>
+    <div class="grid2">
+      <div class="card"><h3>Predict, then verify</h3>
+        <p>Before the simulator shows a result, students enter a numerical prediction. The prediction is locked on the server and graded, so they commit to their reasoning before they see the answer.</p></div>
+      <div class="card"><h3>Infer what is hidden</h3>
+        <p>Several stages hide a probe or tissue parameter, such as the element pitch of a sealed probe, the length of the transmit pulse, or the depth and speed of blood flow. Students have to work it out from experiments at several settings.</p></div>
+      <div class="card"><h3>No brute force</h3>
+        <p>Requirements compete with each other: resolution against penetration, frame rate and aliasing. Turning every setting up to its maximum fails, so students have to reason about the trade-offs.</p></div>
+      <div class="card"><h3>Evidence and integrity</h3>
+        <p>For stages with a hidden parameter, the server computes each measurement and logs every experiment, so the hidden value never reaches the browser. Each student's values are randomized, and written answers must refer to their own data, so copying an answer or asking an AI tool for one doesn't work.</p></div>
+    </div>
+    <p>An instructor dashboard shows each student's progress, attempts, locked predictions, written answers and experiment log, and exports gradebook data.
+      This let me see where students got stuck and follow up with targeted hints and in-class discussion.</p>
+  </section>
+
+  <section>
+    <h2>The seven stages</h2>
+    <table>
+      <thead><tr><th>#</th><th>Stage</th><th>Concepts</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Where is it?</td><td>Pulse-echo ranging with a single element, beam spread, aperture size and angular resolution</td></tr>
+        <tr><td>2</td><td>The sealed probe</td><td>Inferring a hidden element pitch from grating lobes; steering; the element factor</td></tr>
+        <tr><td>3</td><td>How long is the pulse?</td><td>Short-pulse diffraction measured with a hydrophone; rectangular vs. Hann apodization</td></tr>
+        <tr><td>4</td><td>Design under competing specifications</td><td>Array design: pitch, angular sampling, transmit focal zones, dynamic receive, frame rate</td></tr>
+        <tr><td>5</td><td>Making a low-contrast lesion visible</td><td>Speckle statistics, spatial, frequency and sub-aperture compounding, SNR vs. detectability</td></tr>
+        <tr><td>6</td><td>How fast is the blood?</td><td>Pulsed Doppler, range gating, aliasing and the PRF limit, beam-to-flow angle</td></tr>
+        <tr><td>7</td><td>Real or artifact?</td><td>Grating-lobe copies, shadowing, posterior enhancement, Doppler aliasing; proving each with an experiment</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Screenshots</h2>
+    <div class="gallery">
+      <figure class="figure wide">
+        <img src="img/sim/stage2.jpg" alt="Stage 2: phased-array sector image of a point reflector in a sealed probe" loading="lazy">
+        <figcaption><strong>Stage 2, The sealed probe.</strong> The element pitch is hidden. Students steer the beam and change frequency to find the grating-lobe copies, then calculate the pitch from where they appear.</figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="img/sim/stage1.jpg" alt="Stage 1: A-mode echo signal from a single-element transducer in a tank with two ribs" loading="lazy">
+        <figcaption><strong>Stage 1, Where is it?</strong> Find a point reflector hidden behind ribs using only A-mode echoes from different probe positions.</figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="img/sim/stage3.jpg" alt="Stage 3: hydrophone measurements of the focal-plane beam profile" loading="lazy">
+        <figcaption><strong>Stage 3, How long is the pulse?</strong> Measure the beam profile in the focal plane with a hydrophone to infer the number of cycles in the pulse.</figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="img/sim/stage5.jpg" alt="Stage 5: B-mode speckle image with a measurement box for speckle SNR" loading="lazy">
+        <figcaption><strong>Stage 5, Compounding.</strong> Measure speckle SNR as looks are combined and find a lesion that is only 3 dB darker than its surroundings.</figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="img/sim/stage6.jpg" alt="Stage 6: pulsed Doppler with range gate, slow-time samples and Doppler spectrum" loading="lazy">
+        <figcaption><strong>Stage 6, How fast is the blood?</strong> Place the range gate, see aliasing and fix it, then measure the flow velocity.</figcaption>
+      </figure>
+      <figure class="figure wide">
+        <img src="img/sim/stage7.jpg" alt="Stage 7: capstone B-mode image of a phantom with five features that may be real or artifacts" loading="lazy">
+        <figcaption><strong>Stage 7, Real or artifact?</strong> The capstone stage: decide whether each of five features is real or an imaging artifact, and prove it with an experiment.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Under the hood</h2>
+    <p>The acoustic model runs in the student's browser in JavaScript: it sums the echoes from speckle and point reflectors coherently,
+      and models beam widths, grating lobes, attenuation, receiver noise and time-gain compensation. A Python (FastAPI) server
+      runs the instruments for the stages with hidden parameters, stores progress and grades submissions. It also keeps the
+      instructor dashboard and its exports. The grading formulas match the browser simulation exactly, and automated tests check
+      that each student's scenes stay the same when the code is updated during the term.</p>
+    <!-- TODO (optional): student feedback quotes or outcomes, e.g. completion rates or evaluation comments -->
+  </section>
+
+  <p style="margin-top:48px"><a href="index.html#teaching">← Back to teaching</a></p>
+</main>
+
+<footer><div class="inner"><span>© 2026 Ellen Yeats</span><span>Last updated December 2026</span></div></footer>
+</body>
+</html>
