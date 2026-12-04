@@ -95,11 +95,10 @@ p { margin: 0 0 14px; }
 .timeline .when { color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; }
 
 .lectures { counter-reset: lec; list-style: none; padding: 0; margin: 0; }
-.lectures li { counter-increment: lec; position: relative; padding: 10px 0 10px 44px; border-bottom: 1px solid var(--line); }
+.lectures li { position: relative; padding: 10px 0 10px 34px; border-bottom: 1px solid var(--line); }
 .lectures li::before {
-  content: counter(lec); position: absolute; left: 0; top: 10px;
-  width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--bg);
-  font: 600 13px/28px var(--sans); text-align: center;
+  content: ""; position: absolute; left: 10px; top: 20px;
+  width: 9px; height: 9px; border-radius: 50%; background: var(--accent);
 }
 .lectures strong { display: block; }
 .lectures span { color: var(--muted); font-size: 15px; }
