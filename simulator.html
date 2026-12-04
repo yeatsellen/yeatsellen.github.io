@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header class="site-header">
@@ -47,19 +47,20 @@
 
   <section>
     <h2>Design principles</h2>
-    <p>I designed the lab to test whether students understand the physics, not whether they can take caliper measurements.</p>
-    <div class="grid2">
-      <div class="card"><h3>Predict, then verify</h3>
-        <p>Before the simulator shows a result, students enter a numerical prediction. The prediction is locked on the server and graded, so they commit to their reasoning before they see the answer.</p></div>
-      <div class="card"><h3>Infer what is hidden</h3>
-        <p>Several stages hide a probe or tissue parameter, such as the element pitch of a sealed probe, the length of the transmit pulse, or the depth and speed of blood flow. Students have to work it out from experiments at several settings.</p></div>
-      <div class="card"><h3>No brute force</h3>
-        <p>Requirements compete with each other: resolution against penetration, frame rate and aliasing. Turning every setting up to its maximum fails, so students have to reason about the trade-offs.</p></div>
-      <div class="card"><h3>Evidence and integrity</h3>
-        <p>For stages with a hidden parameter, the server computes each measurement and logs every experiment, so the hidden value never reaches the browser. Each student's values are randomized, and written answers must refer to their own data, so copying an answer or asking an AI tool for one doesn't work.</p></div>
+    <p>Those of us in research know that the best way to learn is by doing. However, courses often lack sufficient opportunities to engage
+      in active learning. Therefore, for my classes, I design “hands-on” assignments that guide students to learn through open-ended
+      problem-solving, trial and error, and critical thinking. I designed this ultrasound simulator project for my graduate course in
+      medical imaging to have these features:</p>
+    <div class="grid3">
+      <div class="card"><h3>Open-ended</h3>
+        <p>Like real ultrasound engineers, students begin stages of the simulator with sub-optimal imaging parameters and must find their own solution to improve the image quality.</p></div>
+      <div class="card"><h3>Learning through trial and error</h3>
+        <p>In the age of AI, students always have correct answers at their fingertips. The project is designed to let students make mistakes, learn, and correct their answers.</p></div>
+      <div class="card"><h3>Critical thinking</h3>
+        <p>In the final stage, students design and perform “experiments” to determine whether image features are real objects or artifacts (“fake” features that look real). They work through the logic and experimental design themselves, a skill traditional homework rarely builds.</p></div>
     </div>
-    <p>An instructor dashboard shows each student's progress, attempts, locked predictions, written answers and experiment log, and exports gradebook data.
-      This let me see where students got stuck and follow up with targeted hints and in-class discussion.</p>
+    <p>Assignments like these are critical in this age of AI chatbots, where students lose opportunities to practice or learn from their
+      mistakes. I will incorporate a similar project-based learning experience into all courses that I teach, at the graduate and undergraduate levels.</p>
   </section>
 
   <section>
