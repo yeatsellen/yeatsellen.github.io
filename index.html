@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header class="site-header">
@@ -138,7 +138,7 @@
     </div>
 
     <h3>Lecture topics</h3>
-    <p class="muted small">Each topic starts from first principles and is supported by figures, animations and k-Wave simulations I made for the course.</p>
+    <p class="muted small">Each topic starts from first principles and is supported by figures, animations and k-Wave simulations created for the course.</p>
     <ol class="lectures">
       <li><strong>Introduction to ultrasound imaging</strong><span>Sound waves, pulse-echo, A-mode and B-mode images, and what makes ultrasound unique among imaging modalities</span></li>
       <li><strong>Wave propagation and transmit signals</strong><span>The wave equation, attenuation and dispersion, bandpass pulses, the analytic signal and the envelope</span></li>
@@ -151,29 +151,28 @@
     </ol>
     <!-- TODO: if you want to share a sample lecture, export it to PDF, put it in /teaching and link it here -->
 
-    <h3 id="lecture-figures">Lecture figures</h3>
-    <p class="muted small">A selection of figures and animations I made for these lectures.</p>
+    <h3 id="lecture-figures">Lecture figures &amp; simulations</h3>
+    <p class="muted small">Animations and k-Wave simulations created for the lectures.</p>
+    <figure class="figure">
+      <video src="media/dynamic-receive-focusing.mp4" poster="media/dynamic-receive-focusing.jpg" controls muted loop playsinline preload="none"></video>
+      <figcaption><strong>Dynamic receive focusing.</strong> A transmitted pulse, the echoes returning to each array element, and delay-and-sum beamforming that refocuses at every depth.</figcaption>
+    </figure>
     <div class="gallery">
-      <figure class="figure wide">
+      <figure class="figure">
+        <video src="media/kwave-pulse-echo.mp4" poster="media/kwave-pulse-echo.jpg" controls muted loop playsinline preload="none"></video>
+        <figcaption><strong>Pulse-echo (k-Wave).</strong> A piston transducer sends a short pulse into a layered medium; part of it reflects at each interface.</figcaption>
+      </figure>
+      <figure class="figure">
+        <video src="media/kwave-scanned-bmode.mp4" poster="media/kwave-scanned-bmode.jpg" controls muted loop playsinline preload="none"></video>
+        <figcaption><strong>Building a B-mode image (k-Wave).</strong> A piston is stepped across the medium, firing one pulse and recording one A-line at each position.</figcaption>
+      </figure>
+      <figure class="figure">
+        <video src="media/kwave-spherical-wave.mp4" poster="media/kwave-spherical-wave.jpg" controls muted loop playsinline preload="none"></video>
+        <figcaption><strong>Spherical wave (k-Wave).</strong> A point source radiating a continuous wave, with amplitude falling as 1/r.</figcaption>
+      </figure>
+      <figure class="figure">
         <img class="diagram" src="img/teaching/grating-lobes.png" alt="Element positions as a comb and its Fourier transform; beam patterns for d = λ/2 and d = 1.25λ showing grating lobes in the visible region" loading="lazy">
-        <figcaption><strong>Grating lobes as spatial aliasing.</strong> An array samples its aperture with a comb of elements; the comb's
-          Fourier transform puts copies of the main lobe every 1/d, and they become grating lobes once they enter the visible region |sin θ| ≤ 1.</figcaption>
-      </figure>
-      <figure class="figure">
-        <video src="media/dynamic-receive-focusing.mp4" controls muted loop playsinline preload="metadata"></video>
-        <figcaption><strong>Dynamic receive focusing.</strong> Animation of transmit, returning echoes and delay-and-sum beamforming.</figcaption>
-      </figure>
-      <figure class="figure">
-        <img class="diagram" src="img/teaching/pulsed-doppler.png" alt="Pulsed Doppler: echoes from successive pulses sampled at the range gate form a slow sinusoid" loading="lazy">
-        <figcaption><strong>Pulsed Doppler.</strong> Sampling the echo at the range gate once per pulse traces out a slow sinusoid at the Doppler frequency.</figcaption>
-      </figure>
-      <figure class="figure wide">
-        <img class="diagram" src="img/teaching/off-axis-x.png" alt="Received signal across the focal plane showing the X pattern of edge waves for a short pulse" loading="lazy">
-        <figcaption><strong>Why short pulses change the beam pattern.</strong> Off axis, the pulses from the near and far aperture edges stop overlapping and form an X of weak edge waves.</figcaption>
-      </figure>
-      <figure class="figure wide">
-        <img class="diagram" src="img/teaching/fresnel-parabola.png" alt="Fresnel wavelets as shifted parabolas and their Fraunhofer limit as tilted planes" loading="lazy">
-        <figcaption><strong>From Fresnel to Fraunhofer.</strong> Each wavelet is the same parabola slid sideways; in the far field, all that is left is a tilt, which is why the far-field pattern is a Fourier transform.</figcaption>
+        <figcaption><strong>Grating lobes as spatial aliasing.</strong> The array's comb of elements puts copies of the main lobe every 1/d; they become grating lobes inside |sin θ| ≤ 1.</figcaption>
       </figure>
     </div>
 

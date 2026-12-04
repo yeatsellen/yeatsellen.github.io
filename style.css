@@ -120,6 +120,8 @@ p { margin: 0 0 14px; }
 .figure figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
 .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 22px; margin-top: 18px; }
 .gallery .wide { grid-column: 1 / -1; }
+.gallery video, .gallery img { aspect-ratio: 16 / 10; object-fit: contain; background: #fff; }
+.figure video { background: #fff; }
 
 .feature {
   display: grid; grid-template-columns: 1.25fr 1fr; gap: 26px; align-items: center;
